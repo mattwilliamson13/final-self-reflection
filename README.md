@@ -1,5 +1,5 @@
-# self-reflection-1
-This is the first of three self-reflections that you'll complete during the course. These provide an opportunity for me to learn more about you, check-in on how the course is going, and make sure that getting what you need from the course materials. **This first reflection also helps us set the standards for your assessment in the course.** As such, I'm asking that you complete this in a timely fashion and turn it in by **Aug. 30**.
+# Final Self Reflection
+This is the final self reflection for HES 505. Before you completing this assignment, you should review your initial self-reflection responses and your grading contract for the final project. I realize that many of your projects have changed since you completed that document, but the general intent of your objectives should still be relevant.
 
 ## Instructions
 
@@ -17,30 +17,21 @@ This is the first of three self-reflections that you'll complete during the cour
 
 ## Questions
 
-**About you**
+**Revisiting your Grading Contract**
 
-1. Please tell me a little bit about your research interests and how you imagine integrating spatial data in your research. 
+For each SMART Objective in your grading contract, answer the following (i.e., you should answer each question for each objective individually):
+1. Did you meet your objective? If not, how close did you get?
+2. What was your biggest obstacle to achieving the objective?
+3. Would you know where to start if someone asked you to do this in the future?
 
-2. How do you learn best, and what do you feel is your biggest strength as a student?
+**Revisiting the Course**
+After reviewing your initial self-reflection, answer the following questions:
+1. Which part of the course did you find the most helpful for you, given where you started the course?
+2. Which part of the course did you find the most challenging?
+3. Which part of the course do you wish had more material? Less?
 
-3. If you want to, you can set a goal for this semester for something you want to work on in the context of this course (outside of the topic matter itself) – for example, using StackOverflow to get answers to analysis questions or using git to track progress on homeworks. If you choose to set this type of goal, what can you do to help support yourself in working toward that goal? How can I help you to meet this goal?
-
-4. You can, if you choose, also let me know if there is anything else you have going on this semester that you would like me to know about (e.g., field work, other courses, prepping your qualifying exam, working outside of assistantship).
-
-**This Course**
-
-5. Please tell me a little about your prior experience with R ("I use it all the time", "I am still learning", "I've never used it before"). What do you like most about working with R? What are the biggest obstacles for you when working with R?
-
-6. Describe your experience working with spatial data and GIS (either in R, or ArcGIS, or QGIS etc.). How do you tend to use spatial data (e.g., making maps, desiging field sampling, buidling stastical models)? 
-
-7. How do you feel about taking this course (e.g., neutral, positive, negative) and why (e.g., aspects you are worried about, or looking forward to)?
-
-8. After reviewing the syllabus, give some thought to your objectives for this course. Which parts of this course are going to be most useful to your research? What skills do you really want to focus on during the semester? Once you've given this some thought, craft 3-5 SMART objectives for you in this course. SMART objectives are **S**pecific (e.g., I want to make maps in R), **M**easurable (e.g., I want to build _3 maps displaying different elements of a location_ in R), **A**chievable (e.g., I want to build 3 maps displaying different elements of a location _using ggplot_), **R**elevant (e.g., I want to build 3 maps displaying _social and ecological_ elements of a location using ggplot), and **T**ime-bound (e.g., I want to build 3 maps displaying _social and ecological_ elements of a location using ggplot _for the final project_). Try to think about your overall objectives for the course so that we can use to assess your final project. Remember, these objectives should be based in where you are now and where you'd like to be when the course ends. **If you're not sure how to answer this, schedule a meeting with me to chat about it**.
-
-9. Given the grading 'contracts' laid out in the syllabus and your objectives above, what grade would you like to achieve in this course? How will you support yourself in achieving this grade? How can I help?
-
-10. Are there topics on the syllabus that are particularly important for you? What is missing?
-
-**Final Thoughts**
-
-11. Is there anything else you'd like me to know about you or that you want to know about the course?
+**Helping Me Plan**
+1. What was your favorite part of the course?
+2. What was yor least favorite part of the course?
+3. What is the most important thing I should fix about this course?
+   
